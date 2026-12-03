@@ -1,0 +1,13 @@
+name: hotel_revenue
+version: "1.0.0"
+profile: hotel_revenue
+model-paths: ["models"]
+
+models:
+  hotel_revenue:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

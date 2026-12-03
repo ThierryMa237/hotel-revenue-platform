@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_bookings
+    description: "Réservations nettoyées et typées, une ligne par réservation"
+    columns:
+      - name: booking_id
+        tests:
+          - unique
+          - not_null
+      - name: hotel
+        tests:
+          - accepted_values:
+              values: ["City Hotel", "Resort Hotel"]
+      - name: arrival_date
+        tests:
+          - not_null

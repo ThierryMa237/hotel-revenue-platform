@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: bookings
+        description: "Réservations brutes ingérées depuis Kafka (payload JSON)"
