@@ -11,7 +11,8 @@ models:
       - name: hotel
         tests:
           - accepted_values:
-              values: ["City Hotel", "Resort Hotel"]
+              arguments:
+                values: ["City Hotel", "Resort Hotel"]
       - name: arrival_date
         tests:
           - not_null
